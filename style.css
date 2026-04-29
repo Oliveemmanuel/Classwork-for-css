@@ -1,0 +1,53 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #201313;
+}
+
+/* Navbar */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px;
+    background: #201313;
+    border-bottom: 1px solid #201313;
+}
+
+
+nav a {
+    margin-left: 15px;
+    text-decoration: none;
+    color: white;
+}
+
+h1, h2, h3,h4,h5,h6 {
+    color: white;
+}
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 60px;
+    background: #201313;
+}
+.post p {
+    color: white;
+}
+/* Posts */
+.posts {
+    padding: 40px;
+}
+
+.post {
+    background: w#201313;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #201313;
+    margin-top: 20px;
+}
